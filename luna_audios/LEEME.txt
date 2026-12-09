@@ -1,0 +1,34 @@
+CARPETA luna_audios
+
+Deja esta carpeta junto al archivo index.html (en el mismo lugar) y no cambies su nombre.
+Cada audio de Luna debe llamarse exactamente como en esta lista, en .m4a, .wav, .mp3 o .webm (la extensión del archivo puede variar).
+Si falta alguno, Luna dice esa frase con la voz del navegador.
+
+1. luna_bienvenida  ->  ¡Hola! Soy Luna. Has activado el modo eco. Primero vamos a probar tu micrófono. Di: Hola Luna.
+2. luna_reintento_mic  ->  No te escuché. Inténtalo otra vez. Di: Hola Luna.
+3. luna_explicacion_ltm  ->  ¡Excelente! El micrófono funciona, ¡continuemos! Ahora presta mucha atención: escucha el siguiente texto cuando termine tendrás que repetir. Si te demoras unos segundos iluminaré la palabra en amarillo y te diré cómo empieza. Si sigues en silencio, te la leeré completa y la repetiremos juntos. ¡Así te apoyaré y acompañaré siempre! ¡Comencemos!
+4. luna_modo_tactil  ->  Hola, soy Luna. Como no usaremos micrófono, jugaremos en Modo Táctil. ¡Comencemos!
+5. luna_primero_escuchamos  ->  Primero escucharemos el texto. Escucha con atención. Cuando terminemos de escuchar el texto, te toca a ti.
+6. luna_escucha_palabra  ->  Escucha con atención esta palabra que voy a decir. Se lee:
+7. luna_intento_nuevamente  ->  Vamos otra vez, tú puedes.
+8. luna_no_escuche_palabra  ->  No escuché la palabra
+9. luna_ahora_palabra  ->  Ahora la palabra
+10. luna_cierre_correccion  ->  Cuando termine Luna, léela tú. Yo te escucharé y acompañaré.
+11. luna_lectura_conjunta  ->  Vamos a leerla juntas. Léela conmigo:
+12. luna_lectura_conjunta_fin  ->  ¡Muy bien, la resolvimos juntas!
+13. luna_ltm_paso1  ->  Escucha primero a Luna. Mira la palabra amarilla. La palabra empieza con
+14. luna_ltm_paso1_fin  ->  Cuando termine Luna, lee la palabra en voz alta y sigue leyendo. Yo te escucharé y acompañaré.
+15. luna_ltm_paso1_fin_tactil  ->  Cuando termine Luna, lee la palabra y haz clic en ella.
+16. luna_ltm_paso2  ->  La palabra empieza con
+17. luna_ltm_paso2_fin  ->  Cuando termine Luna, léela tú y haz clic sobre ella.
+18. luna_invitacion  ->  ¡Hola! Soy Luna, tu tutora. Ahora vamos a leer el cuento juntos. Yo leo primero, y tú repites en voz alta. Haz clic en el botón para empezar.
+19. luna_tu_turno_eco  ->  ¡Tu turno! Haz el eco
+20. luna_tu_turno_tactil  ->  Ahora es tu turno. Lee la palabra en voz alta y haz clic en ella para pasar a la siguiente.
+21. luna_ya_esta  ->  ¡Muy bien! Ya está. Sigamos.
+22. luna_no_te_preocupes_tactil  ->  No te preocupes, jugaremos en Modo Táctil. ¡Comencemos!
+23. luna_estrellas_inicio  ->  ¡Muy bien! Obtuviste
+24. luna_estrella_sing  ->  estrella
+25. luna_estrellas_plural  ->  estrellas
+26. luna_estrellas_fin  ->  Puedes continuar a la estación de preguntas.
+
+La cantidad de estrellas se pronuncia con la voz sintetica del navegador.
